@@ -1,0 +1,12 @@
+name: JustTop
+version: 1.0
+main: me.Jacob7870.justTop.JustTop
+api-version: '1.21'
+commands:
+  top:
+    description: Teleport to the highest block at your current location.
+
+permissions:
+  justtop.top:
+    description: Allows the user to use /top
+    default: true
